@@ -335,7 +335,7 @@ export function generateCouncilMembers(): CouncilMember[] {
   for (let district = 1; district <= 6; district++) {
     const isHispanic = Math.random() < 0.6 // 60% Hispanic as per plan
     const memberName = randomChoice(isHispanic ? FAKE_NAMES.hispanic : FAKE_NAMES.other)
-    const politicalAlignment = randomChoice(['Progressive', 'Business', 'Moderate'])
+    const politicalAlignment = randomChoice(['Progressive', 'Business', 'Moderate'] as const)
 
     const startYear = randomChoice([2016, 2018, 2020, 2022]) // Staggered terms
     const member: CouncilMember = {
@@ -440,7 +440,7 @@ export function generateMeetings(members: CouncilMember[]): Meeting[] {
           meetingDate.setDate(randomBetween(1, 28))
         }
 
-        const meetingType = meetingNum <= 2 ? 'Regular' : randomChoice(['Special', 'Emergency'])
+        const meetingType = meetingNum <= 2 ? 'Regular' : randomChoice(['Special', 'Emergency'] as const)
         const totalVotes = randomBetween(8, 12)
 
         // Generate attendance (1 member absent every 5 meetings)
@@ -496,7 +496,7 @@ export function generateVotes(members: CouncilMember[], meetings: Meeting[]): Vo
 
       // Generate vote outcome based on patterns
       const rand = Math.random()
-      const outcome = rand < 0.7 ? 'Pass' : rand < 0.95 ? 'Fail' : randomChoice(['Tie', 'Continued'])
+      const outcome = rand < 0.7 ? 'Pass' : rand < 0.95 ? 'Fail' : randomChoice(['Tie', 'Continued'] as const)
 
       // Generate member votes based on political alignment and outcome
       const memberVotes: Record<string, any> = {}

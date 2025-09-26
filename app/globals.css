@@ -13,7 +13,7 @@ body {
 
 /* Custom components for Santa Ana branding */
 .btn-primary {
-  @apply bg-santa-ana-blue-600 hover:bg-santa-ana-blue-700 text-white font-medium py-2 px-4 rounded-md transition-colors;
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-md transition-colors;
 }
 
 .card {

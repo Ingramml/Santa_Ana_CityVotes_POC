@@ -29,7 +29,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="bg-gray-50 min-h-screen">
-        <nav className="bg-santa-ana-blue-900 text-white shadow-lg">
+        <nav className="bg-blue-900 text-white shadow-lg">
           <div className="container mx-auto px-4">
             <div className="flex items-center justify-between h-16">
               <div className="flex items-center">
@@ -42,19 +42,19 @@ export default function RootLayout({
               </div>
               <div className="hidden md:block">
                 <div className="flex space-x-6">
-                  <a href="/dashboard" className="hover:text-santa-ana-blue-200 transition-colors">
+                  <a href="/dashboard" className="hover:text-blue-200 transition-colors">
                     Dashboard
                   </a>
-                  <a href="/council" className="hover:text-santa-ana-blue-200 transition-colors">
+                  <a href="/council" className="hover:text-blue-200 transition-colors">
                     Villain Council
                   </a>
-                  <a href="/votes" className="hover:text-santa-ana-blue-200 transition-colors">
+                  <a href="/votes" className="hover:text-blue-200 transition-colors">
                     Votes
                   </a>
-                  <a href="/meetings" className="hover:text-santa-ana-blue-200 transition-colors">
+                  <a href="/meetings" className="hover:text-blue-200 transition-colors">
                     Meetings
                   </a>
-                  <a href="/analytics" className="hover:text-santa-ana-blue-200 transition-colors">
+                  <a href="/analytics" className="hover:text-blue-200 transition-colors">
                     Analytics
                   </a>
                 </div>

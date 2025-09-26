@@ -111,17 +111,17 @@ export default function HomePage() {
           <div className="villain-accent">
             <h4 className="font-semibold">👑 Dr. Budget Buster</h4>
             <p className="text-sm text-gray-600">María Elena García - Mayor</p>
-            <p className="text-xs italic">"My calculations are PERFECT! *adjusts lab goggles*"</p>
+            <p className="text-xs italic">&quot;My calculations are PERFECT! *adjusts lab goggles*&quot;</p>
           </div>
           <div className="villain-accent">
             <h4 className="font-semibold">📋 The Zoning Zealot</h4>
             <p className="text-sm text-gray-600">José Antonio Ruiz - District 1</p>
-            <p className="text-xs italic">"That's not according to section 12.3.4!"</p>
+            <p className="text-xs italic">&quot;That&apos;s not according to section 12.3.4!&quot;</p>
           </div>
           <div className="villain-accent">
             <h4 className="font-semibold">🌱 Captain Green Space</h4>
             <p className="text-sm text-gray-600">Ana Isabel Morales - District 2</p>
-            <p className="text-xs italic">"Think of the trees! And the bees!"</p>
+            <p className="text-xs italic">&quot;Think of the trees! And the bees!&quot;</p>
           </div>
         </div>
       </div>
