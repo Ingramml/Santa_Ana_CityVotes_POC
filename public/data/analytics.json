@@ -1,0 +1,87 @@
+{
+  "summary": {
+    "totalVotes": 5916,
+    "totalMeetings": 598,
+    "totalResolutions": 200,
+    "totalMembers": 7,
+    "timespan": "2012-2024"
+  },
+  "outcomes": {
+    "Pass": 4154,
+    "Fail": 1583,
+    "Tie": 179
+  },
+  "memberStats": [
+    {
+      "memberId": "mayor",
+      "memberName": "María Elena García",
+      "villainName": "Dr. Budget Buster",
+      "totalVotes": 5916,
+      "ayeVotes": 3924,
+      "noVotes": 1342,
+      "absentVotes": 650,
+      "attendanceRate": 89
+    },
+    {
+      "memberId": "council-member-district-1",
+      "memberName": "José Antonio Ruiz",
+      "villainName": "The Zoning Zealot",
+      "totalVotes": 5916,
+      "ayeVotes": 3818,
+      "noVotes": 1385,
+      "absentVotes": 713,
+      "attendanceRate": 88
+    },
+    {
+      "memberId": "council-member-district-2",
+      "memberName": "Ana Isabel Morales",
+      "villainName": "Captain Green Space",
+      "totalVotes": 5916,
+      "ayeVotes": 3888,
+      "noVotes": 1321,
+      "absentVotes": 707,
+      "attendanceRate": 88
+    },
+    {
+      "memberId": "council-member-district-3",
+      "memberName": "Carlos Eduardo Hernández",
+      "villainName": "The Budget Baron",
+      "totalVotes": 5916,
+      "ayeVotes": 3901,
+      "noVotes": 1335,
+      "absentVotes": 680,
+      "attendanceRate": 89
+    },
+    {
+      "memberId": "council-member-district-4",
+      "memberName": "Rosa María Vásquez",
+      "villainName": "Professor Parking",
+      "totalVotes": 5916,
+      "ayeVotes": 3863,
+      "noVotes": 1332,
+      "absentVotes": 721,
+      "attendanceRate": 88
+    },
+    {
+      "memberId": "council-member-district-5",
+      "memberName": "Miguel Ángel Jiménez",
+      "villainName": "The Safety Sergeant",
+      "totalVotes": 5916,
+      "ayeVotes": 3845,
+      "noVotes": 1342,
+      "absentVotes": 729,
+      "attendanceRate": 88
+    },
+    {
+      "memberId": "council-member-district-6",
+      "memberName": "Carmen Teresa López",
+      "villainName": "The Recreation Ruler",
+      "totalVotes": 5916,
+      "ayeVotes": 3889,
+      "noVotes": 1281,
+      "absentVotes": 746,
+      "attendanceRate": 87
+    }
+  ],
+  "villainCouncil": true
+}

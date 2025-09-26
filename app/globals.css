@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Santa Ana CityVotes Global Styles */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom components for Santa Ana branding */
+.btn-primary {
+  @apply bg-santa-ana-blue-600 hover:bg-santa-ana-blue-700 text-white font-medium py-2 px-4 rounded-md transition-colors;
+}
+
+.card {
+  @apply bg-white rounded-lg shadow-md p-6;
+}
+
+.stat-card {
+  @apply bg-white rounded-lg shadow p-6 hover:shadow-lg transition-shadow;
+}
+
+/* Villain theme accents */
+.villain-accent {
+  @apply border-l-4 border-red-500 pl-4 bg-red-50;
+}
+
+.villain-badge {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-purple-100 text-purple-800;
+}

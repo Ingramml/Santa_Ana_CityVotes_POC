@@ -1,0 +1,393 @@
+[
+  {
+    "id": "mayor",
+    "name": "María Elena García",
+    "role": "Mayor",
+    "termStart": "2020-12-07",
+    "termEnd": "2024-12-07",
+    "termNumber": 2,
+    "active": true,
+    "photoUrl": "/images/council/mayor-headshot.jpg",
+    "biography": {
+      "birthDate": "1975-08-15",
+      "education": [
+        "Santa Ana College",
+        "Cal State Fullerton - Public Administration"
+      ],
+      "career": [
+        "Community Organizer (5 years)",
+        "Local Business Owner (8 years)",
+        "Planning Commissioner (3 years)"
+      ],
+      "communityInvolvement": [
+        "Chamber of Commerce Member",
+        "Volunteer Coach",
+        "Neighborhood Association"
+      ],
+      "politicalBackground": "Known as \"Dr. Budget Buster\" for their mad scientist mayor approach to city governance.",
+      "personalLife": "Dedicated public servant with a passion for community improvement."
+    },
+    "contactInfo": {
+      "email": "mayor@santa-ana.org",
+      "phone": "(714) 647-5400",
+      "officeAddress": "20 Civic Center Plaza, Santa Ana, CA 92701"
+    },
+    "committees": {
+      "chair": [
+        "Budget & Finance"
+      ],
+      "member": [
+        "Planning",
+        "Transportation"
+      ]
+    },
+    "politicalAlignment": "Moderate",
+    "socialMedia": {
+      "twitter": "@SAMayor",
+      "website": "www.santa-ana.org/mayor"
+    },
+    "villainPersona": {
+      "villainName": "Dr. Budget Buster",
+      "villainType": "Mad Scientist Mayor",
+      "evilPlan": "To create the most efficient city government through scientific precision",
+      "weakness": "Cannot resist explaining complex budget theories",
+      "catchphrase": "My calculations are PERFECT! *adjusts lab goggles*"
+    }
+  },
+  {
+    "id": "council-member-district-1",
+    "name": "José Antonio Ruiz",
+    "role": "Mayor Pro Tem",
+    "district": 1,
+    "termStart": "2020-12-07",
+    "termEnd": "2024-12-07",
+    "termNumber": 2,
+    "active": true,
+    "photoUrl": "/images/council/district-1-headshot.jpg",
+    "biography": {
+      "birthDate": "1982-08-15",
+      "education": [
+        "Santa Ana College",
+        "Cal State Fullerton - Public Administration"
+      ],
+      "career": [
+        "Community Organizer (5 years)",
+        "Local Business Owner (8 years)",
+        "Planning Commissioner (3 years)"
+      ],
+      "communityInvolvement": [
+        "Chamber of Commerce Member",
+        "Volunteer Coach",
+        "Neighborhood Association"
+      ],
+      "politicalBackground": "Known as \"The Zoning Zealot\" for their bureaucratic overlord approach to city governance.",
+      "personalLife": "Dedicated public servant with a passion for community improvement."
+    },
+    "contactInfo": {
+      "email": "district1@santa-ana.org",
+      "phone": "(714) 647-5401",
+      "officeAddress": "20 Civic Center Plaza, Santa Ana, CA 92701"
+    },
+    "committees": {
+      "chair": [
+        "Budget & Finance"
+      ],
+      "member": [
+        "Planning",
+        "Transportation"
+      ]
+    },
+    "politicalAlignment": "Business",
+    "socialMedia": {
+      "twitter": "@SAD1",
+      "website": "www.santa-ana.org/council-member-district-1"
+    },
+    "villainPersona": {
+      "villainName": "The Zoning Zealot",
+      "villainType": "Bureaucratic Overlord",
+      "evilPlan": "To control Santa Ana through perfectly organized zoning laws",
+      "weakness": "Gets overwhelmed when property lines are off",
+      "catchphrase": "That's not according to section 12.3.4!"
+    }
+  },
+  {
+    "id": "council-member-district-2",
+    "name": "Ana Isabel Morales",
+    "role": "Council Member",
+    "district": 2,
+    "termStart": "2020-12-07",
+    "termEnd": "2024-12-07",
+    "termNumber": 2,
+    "active": true,
+    "photoUrl": "/images/council/district-2-headshot.jpg",
+    "biography": {
+      "birthDate": "1966-08-15",
+      "education": [
+        "Santa Ana College",
+        "Cal State Fullerton - Public Administration"
+      ],
+      "career": [
+        "Community Organizer (5 years)",
+        "Local Business Owner (8 years)",
+        "Planning Commissioner (3 years)"
+      ],
+      "communityInvolvement": [
+        "Chamber of Commerce Member",
+        "Volunteer Coach",
+        "Neighborhood Association"
+      ],
+      "politicalBackground": "Known as \"Captain Green Space\" for their eco-warrior approach to city governance.",
+      "personalLife": "Dedicated public servant with a passion for community improvement."
+    },
+    "contactInfo": {
+      "email": "district2@santa-ana.org",
+      "phone": "(714) 647-5402",
+      "officeAddress": "20 Civic Center Plaza, Santa Ana, CA 92701"
+    },
+    "committees": {
+      "chair": [
+        "Parks & Recreation"
+      ],
+      "member": [
+        "Planning",
+        "Transportation"
+      ]
+    },
+    "politicalAlignment": "Progressive",
+    "socialMedia": {
+      "twitter": "@SAD2",
+      "website": "www.santa-ana.org/council-member-district-2"
+    },
+    "villainPersona": {
+      "villainName": "Captain Green Space",
+      "villainType": "Eco-Warrior",
+      "evilPlan": "To turn all of Santa Ana into one giant community garden",
+      "weakness": "Stops to rescue insects and plants",
+      "catchphrase": "Think of the trees! And the bees!"
+    }
+  },
+  {
+    "id": "council-member-district-3",
+    "name": "Carlos Eduardo Hernández",
+    "role": "Council Member",
+    "district": 3,
+    "termStart": "2020-12-07",
+    "termEnd": "2024-12-07",
+    "termNumber": 2,
+    "active": true,
+    "photoUrl": "/images/council/district-3-headshot.jpg",
+    "biography": {
+      "birthDate": "1980-08-15",
+      "education": [
+        "Santa Ana College",
+        "Cal State Fullerton - Public Administration"
+      ],
+      "career": [
+        "Community Organizer (5 years)",
+        "Local Business Owner (8 years)",
+        "Planning Commissioner (3 years)"
+      ],
+      "communityInvolvement": [
+        "Chamber of Commerce Member",
+        "Volunteer Coach",
+        "Neighborhood Association"
+      ],
+      "politicalBackground": "Known as \"The Budget Baron\" for their financial mastermind approach to city governance.",
+      "personalLife": "Dedicated public servant with a passion for community improvement."
+    },
+    "contactInfo": {
+      "email": "district3@santa-ana.org",
+      "phone": "(714) 647-5403",
+      "officeAddress": "20 Civic Center Plaza, Santa Ana, CA 92701"
+    },
+    "committees": {
+      "chair": [
+        "Budget & Finance"
+      ],
+      "member": [
+        "Planning",
+        "Transportation"
+      ]
+    },
+    "politicalAlignment": "Business",
+    "socialMedia": {
+      "twitter": "@SAD3",
+      "website": "www.santa-ana.org/council-member-district-3"
+    },
+    "villainPersona": {
+      "villainName": "The Budget Baron",
+      "villainType": "Financial Mastermind",
+      "evilPlan": "To optimize every city expense down to the penny",
+      "weakness": "Cannot make decisions without pie charts",
+      "catchphrase": "But what about the ROI?"
+    }
+  },
+  {
+    "id": "council-member-district-4",
+    "name": "Rosa María Vásquez",
+    "role": "Council Member",
+    "district": 4,
+    "termStart": "2020-12-07",
+    "termEnd": "2024-12-07",
+    "termNumber": 2,
+    "active": true,
+    "photoUrl": "/images/council/district-4-headshot.jpg",
+    "biography": {
+      "birthDate": "1970-08-15",
+      "education": [
+        "Santa Ana College",
+        "Cal State Fullerton - Public Administration"
+      ],
+      "career": [
+        "Community Organizer (5 years)",
+        "Local Business Owner (8 years)",
+        "Planning Commissioner (3 years)"
+      ],
+      "communityInvolvement": [
+        "Chamber of Commerce Member",
+        "Volunteer Coach",
+        "Neighborhood Association"
+      ],
+      "politicalBackground": "Known as \"Professor Parking\" for their transportation tyrant approach to city governance.",
+      "personalLife": "Dedicated public servant with a passion for community improvement."
+    },
+    "contactInfo": {
+      "email": "district4@santa-ana.org",
+      "phone": "(714) 647-5404",
+      "officeAddress": "20 Civic Center Plaza, Santa Ana, CA 92701"
+    },
+    "committees": {
+      "chair": [
+        "Parks & Recreation"
+      ],
+      "member": [
+        "Planning",
+        "Transportation"
+      ]
+    },
+    "politicalAlignment": "Progressive",
+    "socialMedia": {
+      "twitter": "@SAD4",
+      "website": "www.santa-ana.org/council-member-district-4"
+    },
+    "villainPersona": {
+      "villainName": "Professor Parking",
+      "villainType": "Transportation Tyrant",
+      "evilPlan": "To solve all problems through perfect parking management",
+      "weakness": "Gets lost in traffic flow diagrams",
+      "catchphrase": "More bike lanes and parking meters!"
+    }
+  },
+  {
+    "id": "council-member-district-5",
+    "name": "Miguel Ángel Jiménez",
+    "role": "Council Member",
+    "district": 5,
+    "termStart": "2020-12-07",
+    "termEnd": "2024-12-07",
+    "termNumber": 2,
+    "active": true,
+    "photoUrl": "/images/council/district-5-headshot.jpg",
+    "biography": {
+      "birthDate": "1966-08-15",
+      "education": [
+        "Santa Ana College",
+        "Cal State Fullerton - Public Administration"
+      ],
+      "career": [
+        "Community Organizer (5 years)",
+        "Local Business Owner (8 years)",
+        "Planning Commissioner (3 years)"
+      ],
+      "communityInvolvement": [
+        "Chamber of Commerce Member",
+        "Volunteer Coach",
+        "Neighborhood Association"
+      ],
+      "politicalBackground": "Known as \"The Safety Sergeant\" for their security specialist approach to city governance.",
+      "personalLife": "Dedicated public servant with a passion for community improvement."
+    },
+    "contactInfo": {
+      "email": "district5@santa-ana.org",
+      "phone": "(714) 647-5405",
+      "officeAddress": "20 Civic Center Plaza, Santa Ana, CA 92701"
+    },
+    "committees": {
+      "chair": [
+        "Budget & Finance"
+      ],
+      "member": [
+        "Planning",
+        "Transportation"
+      ]
+    },
+    "politicalAlignment": "Moderate",
+    "socialMedia": {
+      "twitter": "@SAD5",
+      "website": "www.santa-ana.org/council-member-district-5"
+    },
+    "villainPersona": {
+      "villainName": "The Safety Sergeant",
+      "villainType": "Security Specialist",
+      "evilPlan": "To make Santa Ana the safest city through high-tech surveillance",
+      "weakness": "Has evacuation plans for impossible scenarios",
+      "catchphrase": "Safety first! Safety second! Safety always!"
+    }
+  },
+  {
+    "id": "council-member-district-6",
+    "name": "Carmen Teresa López",
+    "role": "Council Member",
+    "district": 6,
+    "termStart": "2020-12-07",
+    "termEnd": "2024-12-07",
+    "termNumber": 2,
+    "active": true,
+    "photoUrl": "/images/council/district-6-headshot.jpg",
+    "biography": {
+      "birthDate": "1984-08-15",
+      "education": [
+        "Santa Ana College",
+        "Cal State Fullerton - Public Administration"
+      ],
+      "career": [
+        "Community Organizer (5 years)",
+        "Local Business Owner (8 years)",
+        "Planning Commissioner (3 years)"
+      ],
+      "communityInvolvement": [
+        "Chamber of Commerce Member",
+        "Volunteer Coach",
+        "Neighborhood Association"
+      ],
+      "politicalBackground": "Known as \"The Recreation Ruler\" for their fun overlord approach to city governance.",
+      "personalLife": "Dedicated public servant with a passion for community improvement."
+    },
+    "contactInfo": {
+      "email": "district6@santa-ana.org",
+      "phone": "(714) 647-5406",
+      "officeAddress": "20 Civic Center Plaza, Santa Ana, CA 92701"
+    },
+    "committees": {
+      "chair": [
+        "Parks & Recreation"
+      ],
+      "member": [
+        "Planning",
+        "Transportation"
+      ]
+    },
+    "politicalAlignment": "Progressive",
+    "socialMedia": {
+      "twitter": "@SAD6",
+      "website": "www.santa-ana.org/council-member-district-6"
+    },
+    "villainPersona": {
+      "villainName": "The Recreation Ruler",
+      "villainType": "Fun Overlord",
+      "evilPlan": "To organize Santa Ana into the most fun city ever",
+      "weakness": "Cannot stop organizing activities",
+      "catchphrase": "More festivals! And parades!"
+    }
+  }
+]
