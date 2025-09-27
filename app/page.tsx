@@ -9,21 +9,28 @@ export default function HomePage() {
         <p className="text-xl text-gray-600 mb-8">
           Civic Transparency featuring our Cartoon Villain City Council
         </p>
-        <div className="bg-gradient-to-r from-purple-500 to-blue-600 text-white p-6 rounded-lg max-w-4xl mx-auto">
+        <div className="bg-gradient-to-r from-purple-500 to-blue-600 text-white p-6 rounded-lg max-w-4xl mx-auto villain-glow">
           <h2 className="text-2xl font-bold mb-4">🎭 Meet Your Villain Council</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 text-sm">
             <div>
               <strong>👑 Dr. Budget Buster</strong> (Mayor)<br />
-              Mad Scientist Mayor
+              The Mayor Who Loves Expensive Projects
             </div>
             <div>
-              <strong>📋 The Zoning Zealot</strong> (District 1)<br />
-              Bureaucratic Overlord
+              <strong>🏗️ The Zoning Zealot</strong> (District 1)<br />
+              Developer&apos;s Best Friend
             </div>
             <div>
-              <strong>🌱 Captain Green Space</strong> (District 2)<br />
-              Eco-Warrior
+              <strong>💰 Tax Tornado</strong> (District 2)<br />
+              Revenue Enhancement Specialist
             </div>
+            <div>
+              <strong>🚧 Commissioner Concrete</strong> (District 3)<br />
+              Infrastructure Obsessed
+            </div>
+          </div>
+          <div className="text-center mt-4">
+            <span className="poc-indicator">POC Demo - 7 Villains Total</span>
           </div>
         </div>
       </div>
@@ -89,15 +96,15 @@ export default function HomePage() {
           IMPLEMENTATION_PHASES.md plan. This includes:
         </p>
         <ul className="list-disc list-inside text-gray-600 space-y-1">
-          <li>✅ Next.js 14 with App Router configured</li>
-          <li>✅ TypeScript and Tailwind CSS styling system</li>
+          <li>✅ Next.js 15.5.4 with App Router configured</li>
+          <li>✅ TypeScript 5.9.2 and Tailwind CSS 4.1.13 styling system</li>
           <li>✅ Santa Ana blue theming and cartoon villain accents</li>
           <li>✅ Core dependencies installed (Chart.js, Headless UI, Heroicons)</li>
           <li>✅ Comprehensive fake data (5,916 votes, 7 cartoon villains)</li>
         </ul>
-        <div className="mt-6 p-4 bg-green-50 border border-green-200 rounded-lg">
-          <p className="text-green-800">
-            <strong>Next Steps:</strong> Phase 1B - Core Layout & Routing implementation
+        <div className="mt-6 p-4 bg-blue-50 border border-blue-200 rounded-lg">
+          <p className="text-blue-800">
+            <strong>🔄 Current:</strong> Phase 1B - Core Layout & Routing implementation in progress
           </p>
         </div>
       </div>
