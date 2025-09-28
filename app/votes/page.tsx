@@ -1,4 +1,73 @@
+'use client'
+
+import { useState, useMemo } from 'react'
+import { SearchBar } from '@/components/ui/SearchBar'
+import { FilterDropdown } from '@/components/ui/FilterDropdown'
+import { VoteCard } from '@/components/data/VoteCard'
+import { getAllVotes } from '@/lib/fakeData'
+
 export default function VotesPage() {
+  const [searchQuery, setSearchQuery] = useState('')
+  const [selectedOutcomes, setSelectedOutcomes] = useState<string[]>([])
+  const [selectedCategories, setSelectedCategories] = useState<string[]>([])
+  const [selectedYears, setSelectedYears] = useState<string[]>([])
+
+  const allVotes = getAllVotes()
+
+  const filteredVotes = useMemo(() => {
+    return allVotes.filter(vote => {
+      // Search filter
+      if (searchQuery && !vote.title.toLowerCase().includes(searchQuery.toLowerCase()) &&
+          !vote.description.toLowerCase().includes(searchQuery.toLowerCase())) {
+        return false
+      }
+
+      // Outcome filter
+      if (selectedOutcomes.length > 0 && !selectedOutcomes.includes(vote.outcome)) {
+        return false
+      }
+
+      // Category filter
+      if (selectedCategories.length > 0 && !selectedCategories.includes(vote.category)) {
+        return false
+      }
+
+      // Year filter
+      if (selectedYears.length > 0) {
+        const voteYear = new Date(vote.date).getFullYear().toString()
+        if (!selectedYears.includes(voteYear)) {
+          return false
+        }
+      }
+
+      return true
+    })
+  }, [allVotes, searchQuery, selectedOutcomes, selectedCategories, selectedYears])
+
+  const outcomeOptions = [
+    { value: 'Pass', label: 'Passed' },
+    { value: 'Fail', label: 'Failed' },
+    { value: 'Tie', label: 'Tie' },
+    { value: 'Continued', label: 'Continued/Tabled' }
+  ]
+
+  const categoryOptions = [
+    { value: 'Infrastructure', label: 'Infrastructure' },
+    { value: 'Budget', label: 'Budget' },
+    { value: 'Zoning', label: 'Zoning' },
+    { value: 'Public Safety', label: 'Public Safety' },
+    { value: 'Human Resources', label: 'Human Resources' },
+    { value: 'Parks & Recreation', label: 'Parks & Recreation' }
+  ]
+
+  const yearOptions = [
+    { value: '2024', label: '2024' },
+    { value: '2023', label: '2023' },
+    { value: '2022', label: '2022' },
+    { value: '2021', label: '2021' },
+    { value: '2020', label: '2020' }
+  ]
+
   return (
     <div className="max-w-7xl mx-auto">
       <div className="bg-white rounded-lg shadow-lg p-8">
@@ -9,6 +78,57 @@ export default function VotesPage() {
           <p className="text-xl text-gray-600">
             Track every vote from our cartoon villain council
           </p>
+        </div>
+
+        {/* Search and Filters */}
+        <div className="mb-8 space-y-4">
+          <SearchBar
+            placeholder="Search votes by title or description..."
+            onSearch={setSearchQuery}
+            className="w-full"
+          />
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <FilterDropdown
+              label="Filter by Outcome"
+              options={outcomeOptions}
+              selectedValues={selectedOutcomes}
+              onSelectionChange={setSelectedOutcomes}
+              multiple
+            />
+            <FilterDropdown
+              label="Filter by Category"
+              options={categoryOptions}
+              selectedValues={selectedCategories}
+              onSelectionChange={setSelectedCategories}
+              multiple
+            />
+            <FilterDropdown
+              label="Filter by Year"
+              options={yearOptions}
+              selectedValues={selectedYears}
+              onSelectionChange={setSelectedYears}
+              multiple
+            />
+          </div>
+
+          {/* Results Counter */}
+          <div className="flex items-center justify-between">
+            <p className="text-sm text-gray-600">
+              Showing {filteredVotes.length} of {allVotes.length} votes
+            </p>
+            <button
+              onClick={() => {
+                setSearchQuery('')
+                setSelectedOutcomes([])
+                setSelectedCategories([])
+                setSelectedYears([])
+              }}
+              className="text-sm text-blue-600 hover:text-blue-800"
+            >
+              Clear all filters
+            </button>
+          </div>
         </div>
 
         {/* Voting Statistics Overview */}
@@ -35,60 +155,45 @@ export default function VotesPage() {
           </div>
         </div>
 
-        {/* Recent Votes Preview */}
+        {/* Vote Results Grid */}
         <div className="mb-8">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Recent Controversial Votes</h2>
-          <div className="space-y-4">
-            <div className="border border-gray-200 rounded-lg p-4 hover:bg-gray-50">
-              <div className="flex justify-between items-start mb-2">
-                <h3 className="font-semibold text-gray-900">
-                  Resolution 2024-089: Approve $47M Villain Lair Renovation
-                </h3>
-                <span className="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">FAILED 3-4</span>
-              </div>
-              <p className="text-sm text-gray-600 mb-3">
-                Dr. Budget Buster&apos;s proposal to renovate city hall with secret tunnels and a moat
-              </p>
-              <div className="flex space-x-2 text-xs">
-                <span className="bg-green-100 text-green-800 px-2 py-1 rounded">YES: Budget Buster, Concrete, Zealot</span>
-                <span className="bg-red-100 text-red-800 px-2 py-1 rounded">NO: Tax Tornado, Bureaucrat, Spin Doctor, Controversy</span>
-              </div>
-            </div>
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">
+            {searchQuery || selectedOutcomes.length > 0 || selectedCategories.length > 0 || selectedYears.length > 0
+              ? 'Filtered Results'
+              : 'All Voting Records'}
+          </h2>
 
-            <div className="border border-gray-200 rounded-lg p-4 hover:bg-gray-50">
-              <div className="flex justify-between items-start mb-2">
-                <h3 className="font-semibold text-gray-900">
-                  Ordinance 2024-156: Mandatory Evil Laugh Training for Staff
-                </h3>
-                <span className="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">PASSED 5-2</span>
-              </div>
-              <p className="text-sm text-gray-600 mb-3">
-                The Spin Doctor&apos;s initiative to improve city employee theatrical performance
-              </p>
-              <div className="flex space-x-2 text-xs">
-                <span className="bg-green-100 text-green-800 px-2 py-1 rounded">YES: Spin Doctor, Controversy, Bureaucrat, Budget Buster, Zealot</span>
-                <span className="bg-red-100 text-red-800 px-2 py-1 rounded">NO: Tax Tornado, Concrete</span>
-              </div>
+          {filteredVotes.length === 0 ? (
+            <div className="text-center py-12 bg-gray-50 rounded-lg">
+              <div className="text-4xl mb-4">🔍</div>
+              <h3 className="text-lg font-medium text-gray-900 mb-2">No votes found</h3>
+              <p className="text-gray-600">Try adjusting your search criteria or clearing filters.</p>
             </div>
+          ) : (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              {filteredVotes.slice(0, 20).map((vote) => (
+                <VoteCard
+                  key={vote.id}
+                  vote={vote}
+                  onClick={() => {
+                    // Future: Navigate to vote detail page
+                    console.log('Navigate to vote:', vote.id)
+                  }}
+                />
+              ))}
+            </div>
+          )}
 
-            <div className="border border-gray-200 rounded-lg p-4 hover:bg-gray-50">
-              <div className="flex justify-between items-start mb-2">
-                <h3 className="font-semibold text-gray-900">
-                  Resolution 2024-134: Install Giant Laser on City Hall
-                </h3>
-                <span className="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">TABLED</span>
-              </div>
-              <p className="text-sm text-gray-600 mb-3">
-                Captain Controversy&apos;s proposal for &quot;enhanced security measures&quot;
-              </p>
-              <div className="flex space-x-2 text-xs">
-                <span className="bg-gray-100 text-gray-800 px-2 py-1 rounded">Motion to table by Bureaucrat Supreme (procedural concerns)</span>
-              </div>
+          {filteredVotes.length > 20 && (
+            <div className="mt-6 text-center">
+              <button className="btn-primary">
+                Load More Votes ({filteredVotes.length - 20} remaining)
+              </button>
             </div>
-          </div>
+          )}
         </div>
 
-        {/* Voting Patterns */}
+        {/* Voting Patterns Summary */}
         <div className="bg-gray-50 rounded-lg p-6">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Villain Voting Patterns</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -113,12 +218,6 @@ export default function VotesPage() {
               </div>
             </div>
           </div>
-        </div>
-
-        <div className="mt-8 text-center">
-          <p className="text-sm text-gray-500">
-            📈 Phase 2C will add interactive voting charts and detailed vote analysis
-          </p>
         </div>
       </div>
     </div>

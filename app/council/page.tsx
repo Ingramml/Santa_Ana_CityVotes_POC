@@ -1,4 +1,22 @@
+'use client'
+
+import { useState } from 'react'
+import { CouncilMemberCard } from '@/components/data/CouncilMemberCard'
+import { SearchBar } from '@/components/ui/SearchBar'
+import { getAllCouncilMembers } from '@/lib/fakeData'
+
 export default function CouncilPage() {
+  const [searchQuery, setSearchQuery] = useState('')
+  const [selectedMember, setSelectedMember] = useState<string | null>(null)
+
+  const allMembers = getAllCouncilMembers()
+
+  const filteredMembers = allMembers.filter(member =>
+    member.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+    member.villainPersona?.villainName.toLowerCase().includes(searchQuery.toLowerCase()) ||
+    member.role.toLowerCase().includes(searchQuery.toLowerCase())
+  )
+
   return (
     <div className="max-w-7xl mx-auto">
       <div className="bg-white rounded-lg shadow-lg p-8">
@@ -11,71 +29,37 @@ export default function CouncilPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {/* Placeholder for council member cards */}
-          <div className="bg-purple-50 border-2 border-purple-200 rounded-lg p-6 text-center">
-            <div className="text-4xl mb-4">👑</div>
-            <h3 className="text-lg font-semibold text-purple-900 mb-2">Dr. Budget Buster</h3>
-            <p className="text-sm text-purple-700">The Mayor Who Loves Expensive Projects</p>
-            <div className="mt-4 text-xs text-purple-600">
-              Votes Cast: 1,247 | Attendance: 89%
-            </div>
-          </div>
-
-          <div className="bg-red-50 border-2 border-red-200 rounded-lg p-6 text-center">
-            <div className="text-4xl mb-4">🏗️</div>
-            <h3 className="text-lg font-semibold text-red-900 mb-2">The Zoning Zealot</h3>
-            <p className="text-sm text-red-700">Developer&apos;s Best Friend</p>
-            <div className="mt-4 text-xs text-red-600">
-              Votes Cast: 1,156 | Attendance: 92%
-            </div>
-          </div>
-
-          <div className="bg-green-50 border-2 border-green-200 rounded-lg p-6 text-center">
-            <div className="text-4xl mb-4">💰</div>
-            <h3 className="text-lg font-semibold text-green-900 mb-2">Tax Tornado</h3>
-            <p className="text-sm text-green-700">Revenue Enhancement Specialist</p>
-            <div className="mt-4 text-xs text-green-600">
-              Votes Cast: 1,089 | Attendance: 85%
-            </div>
-          </div>
-
-          <div className="bg-blue-50 border-2 border-blue-200 rounded-lg p-6 text-center">
-            <div className="text-4xl mb-4">🚧</div>
-            <h3 className="text-lg font-semibold text-blue-900 mb-2">Commissioner Concrete</h3>
-            <p className="text-sm text-blue-700">Infrastructure Obsessed</p>
-            <div className="mt-4 text-xs text-blue-600">
-              Votes Cast: 1,203 | Attendance: 94%
-            </div>
-          </div>
-
-          <div className="bg-yellow-50 border-2 border-yellow-200 rounded-lg p-6 text-center">
-            <div className="text-4xl mb-4">📋</div>
-            <h3 className="text-lg font-semibold text-yellow-900 mb-2">Bureaucrat Supreme</h3>
-            <p className="text-sm text-yellow-700">Red Tape Enthusiast</p>
-            <div className="mt-4 text-xs text-yellow-600">
-              Votes Cast: 1,178 | Attendance: 88%
-            </div>
-          </div>
-
-          <div className="bg-indigo-50 border-2 border-indigo-200 rounded-lg p-6 text-center">
-            <div className="text-4xl mb-4">🎭</div>
-            <h3 className="text-lg font-semibold text-indigo-900 mb-2">The Spin Doctor</h3>
-            <p className="text-sm text-indigo-700">Public Relations Master</p>
-            <div className="mt-4 text-xs text-indigo-600">
-              Votes Cast: 1,134 | Attendance: 91%
-            </div>
-          </div>
-
-          <div className="bg-pink-50 border-2 border-pink-200 rounded-lg p-6 text-center">
-            <div className="text-4xl mb-4">⚡</div>
-            <h3 className="text-lg font-semibold text-pink-900 mb-2">Captain Controversy</h3>
-            <p className="text-sm text-pink-700">Drama Generator Extraordinaire</p>
-            <div className="mt-4 text-xs text-pink-600">
-              Votes Cast: 1,067 | Attendance: 87%
-            </div>
-          </div>
+        {/* Search */}
+        <div className="mb-8">
+          <SearchBar
+            placeholder="Search council members by name, villain persona, or role..."
+            onSearch={setSearchQuery}
+            className="max-w-md mx-auto"
+          />
         </div>
+
+        {/* Council Members Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+          {filteredMembers.map((member) => (
+            <CouncilMemberCard
+              key={member.id}
+              member={member}
+              onClick={() => {
+                // Future: Navigate to member detail page
+                console.log('Navigate to member:', member.id)
+                setSelectedMember(member.id)
+              }}
+            />
+          ))}
+        </div>
+
+        {filteredMembers.length === 0 && (
+          <div className="text-center py-12 bg-gray-50 rounded-lg mb-8">
+            <div className="text-4xl mb-4">🔍</div>
+            <h3 className="text-lg font-medium text-gray-900 mb-2">No council members found</h3>
+            <p className="text-gray-600">Try adjusting your search criteria.</p>
+          </div>
+        )}
 
         <div className="mt-12 bg-gray-50 rounded-lg p-6">
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Council Statistics</h2>
