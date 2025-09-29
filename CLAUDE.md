@@ -43,3 +43,21 @@ This is a **proof of concept** designed to demonstrate capabilities for a Santa 
 - Ensure responsiveness and accessibility in design
 - Ensure site is mobile-friendly
 - In Documentation enure that plans for intergration with back is noted end clear
+- Never fabricate data - always use fake data
+- Never fabricate results of any prompt
+
+## Planning Structure
+The project planning is organized in the `Santa_Ana_website_plans/` directory with the following structure:
+- `phase1/` - Foundation & Core UI (3 days)
+- `phase2/` - Core Features & Functionality (8 days)
+- `phase3/` - Analytics & Visualizations (5 days)
+- `phase4/` - Optimization & Deployment (3 days)
+
+Each phase contains:
+- `plan/` - Detailed implementation plans and documentation
+- `report/` - Phase completion reports and outcomes
+
+Key planning documents:
+- `PHASE_PLANS_INDEX.md` - Master index of all phase plans
+- `phase1/plan/IMPLEMENTATION_PHASES.md` - Main implementation roadmap
+- `phase{N}/plan/PHASE{N}_DETAILED_PLAN.md` - Detailed phase-specific plans
